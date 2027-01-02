@@ -3,7 +3,7 @@ import Navigation from "../components/Navigation";
 import Hero from "../components/Hero";
 import About from "../components/About";
 import Timeline from "../components/Timeline";
-// import Projects from "../components/Projects";
+import Projects from "../components/Projects";
 import Skills from "../components/Skills";
 import Education from "../components/Education";
 import Contact from "../components/Contact";
@@ -21,9 +21,9 @@ const Index = () => {
       <div id="timeline">
         <Timeline />
       </div>
-      {/* <div id="projects">
+      <div id="projects">
         <Projects />
-      </div> */}
+      </div>
       <div id="skills">
         <Skills />
       </div>

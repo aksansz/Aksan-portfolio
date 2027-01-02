@@ -1,5 +1,5 @@
 
-import { Code, Database, Cloud, Wrench } from "lucide-react";
+import { Bot, Code, Database, Cloud, Package, Wrench } from "lucide-react";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const Skills = () => {
@@ -29,8 +29,22 @@ const Skills = () => {
       id: 4,
       title: "Cloud & Tools",
       icon: Cloud,
-      skills: ["Azure", "AWS", "Firebase", "Supabase", "RevenueCat", "Visual Studio", "VSCode", "Git", "Azure DevOps"],
+      skills: ["Azure", "AWS", "Firebase", "Supabase", "RevenueCat", "Visual Studio", "VSCode", "Git", "GitHub Actions", "Docker", "Azure DevOps"],
       color: "from-orange-500 to-red-600"
+    },
+    {
+      id: 5,
+      title: "Product",
+      icon: Package,
+      skills: ["Product Analytics", "Subscriptions & In-App Purchases", "Push Notifications", "Offline-First", "Real-Time Systems"],
+      color: "from-cyan-500 to-blue-600"
+    },
+    {
+      id: 6,
+      title: "AI-Assisted Development",
+      icon: Bot,
+      skills: ["Claude Code", "Codex", "Cursor", "Spec-Driven Agentic Workflows"],
+      color: "from-violet-500 to-purple-600"
     }
   ];
 
@@ -46,7 +60,7 @@ const Skills = () => {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {skillCategories.map((category) => {
             const IconComponent = category.icon;
             return (

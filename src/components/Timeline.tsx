@@ -8,18 +8,20 @@ const Timeline = () => {
     {
       id: 1,
       company: "TUSAnaliz",
-      role: "Founding Engineer",
+      role: "Lead Product Engineer",
       location: "Turkey",
       period: "Jun 2025 - Current",
       achievements: [
-        "Developed a full-stack TUS exam preparation platform enabling users to solve 200-question mock exams with detailed topic and subtopic-level analytics — serving 1,000+ active subscribers and handling 10,000+ daily question answers",
-        "Designed and implemented backend services using .NET 6, Entity Framework Core, and MySQL, modeling complex exam workflows and processing 500,000+ user answer records with strong focus on data integrity, validation, and consistency across edge cases like duplicate submissions and partial sync scenarios",
+        "Rebuilt a TUS exam preparation product from scratch after the previous version kept losing users over performance, UX and missing features — now serving 1,500+ active subscribers, all acquired since the relaunch, and handling 5,000+ daily question answers",
+        "Owned scope, prioritization, architecture and delivery, setting priorities in regular sessions with the customer",
+        "Delivered 200-question mock exams with detailed topic and subtopic-level analytics",
+        "Designed and implemented backend services using .NET 10, Entity Framework Core, and MySQL, modeling complex exam workflows and processing 100,000+ user answer records with strong focus on data integrity, validation, and consistency across edge cases like duplicate submissions and partial sync scenarios",
         "Built a fault-tolerant exam session system ensuring user answers remain secure during interruptions such as app crashes or network issues, using device-side persistence and server synchronization",
         "Developed analytics features including topic-based performance insights, favorite question tracking, and filtered review flows to support personalized learning",
         "Built a React-based admin panel for managing editorial content (blog system with categories and rich-text pages) and monitoring analytics, including topic-level performance breakdowns and per-user exam statistics",
         "Instrumented product analytics to track user activity, exam completion, and engagement patterns"
       ],
-      skills: ["React Native", "Expo", ".NET 6", "Entity Framework", "MySQL", "React"],
+      skills: ["React Native", "Expo", ".NET 10", "Entity Framework", "MySQL", "React"],
       isActive: true,
       color: "from-emerald-500 to-teal-500"
     },
@@ -30,7 +32,8 @@ const Timeline = () => {
       location: "USA",
       period: "Oct 2024 - May 2025",
       achievements: [
-        "Shipped two products: Yes-No-Stories (Swift iOS app with story puzzles in a guided Yes/No flow — filters, ratings, audio, localization, in-app purchases, and small backend tasks hosted on Firebase) and Tennist (cross-platform tennis community app on iOS and Android using React, TypeScript, Capacitor, and Supabase with matches, open play, rankings, chat, and push)",
+        "Co-developed and launched two products from zero, sharing product and technical decisions with a co-founder: Yes-No-Stories (Swift iOS app with story puzzles in a guided Yes/No flow — filters, ratings, audio, localization, in-app purchases, and small backend tasks hosted on Firebase) and UniPadel, formerly Tennist (cross-platform tennis community app on iOS and Android using React, TypeScript, Capacitor, and Supabase with matches, open play, rankings, chat, and push)",
+        "Defined UniPadel's requirements by interviewing clubs, courts and players",
         "Implemented a robust data persistence system using CoreData and CloudKit, enabling seamless offline functionality and cross-device data synchronization for user progress and preferences",
         "Integrated multiple cloud services (iCloud, Firebase, RevenueCat) to create a comprehensive backend infrastructure and in-app purchase management",
         "Built Supabase-powered match, profile, and chat features with live UI updates, plus in-app and device notifications that open the correct in-app flow so important match and community events finish reliably"

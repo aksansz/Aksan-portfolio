@@ -1,2 +1,3 @@
 User-agent: *
-Disallow: /
+Disallow: /Abdullah_Aksan_CV.pdf
+Allow: /

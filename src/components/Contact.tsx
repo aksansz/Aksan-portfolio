@@ -1,5 +1,5 @@
 
-import { Mail, Phone, MapPin, Github, Linkedin } from "lucide-react";
+import { Mail, MapPin, Github, Linkedin } from "lucide-react";
 import { Card, CardContent } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 
@@ -18,7 +18,7 @@ const Contact = () => {
         
         <div className="mb-12">
           <h3 className="text-xl font-bold text-white mb-6">Contact Information</h3>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 max-w-3xl mx-auto">
             <Card className="bg-slate-800/50 border-slate-700 hover:bg-slate-700/50 transition-all duration-300">
               <CardContent className="p-4 text-center">
                 <div className="w-12 h-12 bg-gradient-to-r from-blue-500 to-indigo-600 rounded-xl flex items-center justify-center mx-auto mb-3">
@@ -29,20 +29,6 @@ const Contact = () => {
                   className="text-slate-300 hover:text-white transition-colors text-base"
                 >
                   abdullahaksan0@gmail.com
-                </a>
-              </CardContent>
-            </Card>
-            
-            <Card className="bg-slate-800/50 border-slate-700 hover:bg-slate-700/50 transition-all duration-300">
-              <CardContent className="p-4 text-center">
-                <div className="w-12 h-12 bg-gradient-to-r from-emerald-500 to-teal-600 rounded-xl flex items-center justify-center mx-auto mb-3">
-                  <Phone className="h-6 w-6 text-white" />
-                </div>
-                <a 
-                  href="tel:+905057422442" 
-                  className="text-slate-300 hover:text-white transition-colors text-base"
-                >
-                  +90 5057422442
                 </a>
               </CardContent>
             </Card>
@@ -90,7 +76,7 @@ const Contact = () => {
         </div>
         
         <div className="text-center text-slate-400">
-          <p className="text-sm">&copy; 2024 Abdullah Aksan. All rights reserved.</p>
+          <p className="text-sm">&copy; {new Date().getFullYear()} Abdullah Aksan. All rights reserved.</p>
         </div>
       </div>
     </section>

@@ -20,22 +20,24 @@ const About = () => {
               </div>
               
               <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl mx-auto">
-                I build production-ready mobile and backend systems that handle real users, real data, and
-                real-world edge cases. Recently, I developed a full-stack platform used by{" "}
-                <span className="font-semibold text-slate-900 dark:text-white">1,000+ active users</span>,
+                I'm a product-minded full-stack engineer with{" "}
+                <span className="font-semibold text-slate-900 dark:text-white">4+ years of experience</span>{" "}
+                taking products from idea to production. Most recently, I rebuilt a subscription platform from
+                scratch, now serving{" "}
+                <span className="font-semibold text-slate-900 dark:text-white">1,500+ active subscribers</span>,
                 processing{" "}
-                <span className="font-semibold text-slate-900 dark:text-white">500,000+ data records</span>{" "}
+                <span className="font-semibold text-slate-900 dark:text-white">100,000+ data records</span>{" "}
                 and handling{" "}
                 <span className="font-semibold text-slate-900 dark:text-white">
-                  10,000+ daily question answers
+                  5,000+ daily question answers
                 </span>
                 .
               </p>
 
               <p className="text-base text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl mx-auto">
-                My focus is not just writing code, but building systems that are scalable, reliable, and
-                insight-driven — products that grow with users, stay crash-safe, and surface meaningful
-                analytics.
+                I drive product decisions from user and customer discovery to shipped features, and build
+                systems that are scalable, reliable and crash-safe. I work AI-assisted with Claude Code, Codex
+                and Cursor in a spec-driven workflow, reviewing every change.
               </p>
 
               <div className="grid sm:grid-cols-2 gap-3 max-w-3xl mx-auto pt-2 text-left">

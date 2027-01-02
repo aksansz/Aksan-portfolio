@@ -1,18 +1,8 @@
 
-import { ArrowDown, Download, Github, Mail, MapPin, Phone, Linkedin } from "lucide-react";
+import { ArrowDown, Download, Github, Mail, MapPin, Linkedin } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Hero = () => {
-  const handleResumeDownload = () => {
-    const link = document.createElement('a');
-    link.href = '/lovable-uploads/7fdd0764-1d17-4024-b584-5020b8e62296.png';
-    link.download = 'Abdullah_Aksan_Resume.png';
-    link.target = '_blank';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-  };
-
   return (
     <section className="min-h-screen flex items-center justify-center relative overflow-hidden pt-16">
       {/* Modern gradient background */}
@@ -40,11 +30,14 @@ const Hero = () => {
           </div>
           
           <div className="space-y-4">
+            <p className="text-lg md:text-xl font-semibold text-slate-700 dark:text-slate-300">
+              Full-Stack Product Engineer
+            </p>
             <p className="text-xl md:text-2xl font-semibold bg-gradient-to-r from-blue-600 via-indigo-600 to-purple-600 dark:from-blue-400 dark:via-indigo-400 dark:to-purple-400 bg-clip-text text-transparent">
               I Build Scalable Mobile Apps & Backend Systems
             </p>
-            <p className="text-base text-slate-500 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
-              Used by <span className="font-semibold text-slate-700 dark:text-slate-300">1,000+ users</span> • <span className="font-semibold text-slate-700 dark:text-slate-300">500,000+ data records</span> • <span className="font-semibold text-slate-700 dark:text-slate-300">10,000+ daily question answers</span>
+            <p className="text-base text-slate-500 dark:text-slate-400 max-w-3xl mx-auto leading-relaxed">
+              Used by <span className="font-semibold text-slate-700 dark:text-slate-300">1,500+ active subscribers</span> • <span className="font-semibold text-slate-700 dark:text-slate-300">100,000+ data records</span> • <span className="font-semibold text-slate-700 dark:text-slate-300">5,000+ daily question answers</span>
             </p>
           </div>
 
@@ -54,10 +47,6 @@ const Hero = () => {
               <span className="font-medium text-sm">Istanbul, Turkey</span>
             </div>
             <div className="flex items-center gap-2 hover:text-slate-900 dark:hover:text-white transition-colors">
-              <Phone className="h-4 w-4" />
-              <span className="font-medium text-sm">+90 5057422442</span>
-            </div>
-            <div className="flex items-center gap-2 hover:text-slate-900 dark:hover:text-white transition-colors">
               <Mail className="h-4 w-4" />
               <span className="font-medium text-sm">abdullahaksan0@gmail.com</span>
             </div>
@@ -65,12 +54,14 @@ const Hero = () => {
         </div>
 
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <Button 
-            onClick={handleResumeDownload}
+          <Button
+            asChild
             className="flex items-center gap-3 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-700 hover:to-indigo-700 text-white px-8 py-4 text-lg font-semibold rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 transform hover:-translate-y-1"
           >
-            <Download className="h-5 w-5" />
-            Download Resume
+            <a href="/Abdullah_Aksan_CV.pdf" download="Abdullah_Aksan_CV.pdf">
+              <Download className="h-5 w-5" />
+              Download Resume
+            </a>
           </Button>
           
           <Button 

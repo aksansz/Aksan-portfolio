@@ -1,9 +1,11 @@
 
 import { useState, useEffect } from 'react';
+import { Menu, X } from 'lucide-react';
 import { Button } from '@/components/ui/button';
 
 const Navigation = () => {
   const [activeSection, setActiveSection] = useState('hero');
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   const menuItems = [
     { id: 'about', label: 'About' },
@@ -15,6 +17,7 @@ const Navigation = () => {
   ];
 
   const scrollToSection = (sectionId: string) => {
+    setIsMenuOpen(false);
     const element = document.getElementById(sectionId);
     if (element) {
       const offset = 80; // Account for navbar height
@@ -27,6 +30,7 @@ const Navigation = () => {
   };
 
   const scrollToTop = () => {
+    setIsMenuOpen(false);
     window.scrollTo({
       top: 0,
       behavior: 'smooth'
@@ -95,14 +99,35 @@ const Navigation = () => {
             <Button
               variant="ghost"
               size="icon"
+              aria-label={isMenuOpen ? 'Close menu' : 'Open menu'}
+              aria-expanded={isMenuOpen}
+              aria-controls="mobile-menu"
+              onClick={() => setIsMenuOpen((open) => !open)}
               className="text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 hover:bg-blue-50 dark:hover:bg-slate-800 rounded-xl"
             >
-              <svg className="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
-              </svg>
+              {isMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
             </Button>
           </div>
         </div>
+
+        {isMenuOpen && (
+          <div id="mobile-menu" className="md:hidden flex flex-col gap-1 pb-4">
+            {menuItems.map((item) => (
+              <Button
+                key={item.id}
+                variant="ghost"
+                className={`w-full justify-start text-base font-semibold px-4 py-2 rounded-xl hover:bg-blue-50 dark:hover:bg-slate-800 ${
+                  activeSection === item.id
+                    ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-slate-800'
+                    : 'text-slate-700 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400'
+                }`}
+                onClick={() => scrollToSection(item.id)}
+              >
+                {item.label}
+              </Button>
+            ))}
+          </div>
+        )}
       </div>
     </nav>
   );
